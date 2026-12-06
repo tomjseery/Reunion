@@ -1,25 +1,21 @@
 {
+  "permissions": {
+    "allow": []
+  },
   "extraKnownMarketplaces": {
-    "tj-agents": {
+    "tjentic": {
       "source": {
         "source": "github",
-        "repo": "tj-agents/marketplace"
-      },
-      "autoUpdate": true
+        "repo": "tjentic/marketplace"
+      }
     }
   },
   "enabledPlugins": {
-    "agent-store@tj-agents": true,
-    "agent@tj-agents": true,
-    "base@tj-agents": true,
-    "cli@tj-agents": true,
-    "dotnet@tj-agents": true,
-    "engineering@tj-agents": true,
-    "github-actions@tj-agents": true,
-    "personal@tj-agents": true,
-    "workflow@tj-agents": true
-  },
-  "permissions": {
-    "allow": []
+    "agent@tjentic": true,
+    "design@tjentic": true,
+    "dev@tjentic": true,
+    "dotnet@tjentic": true,
+    "github-actions@tjentic": true,
+    "personal@tjentic": true
   }
 }
