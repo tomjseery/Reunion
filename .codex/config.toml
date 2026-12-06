@@ -1,37 +1,24 @@
 approval_policy = "never"
 default_permissions = ":danger-full-access"
 
-# BEGIN repo-declared agent capabilities
-[marketplaces.tj-agents]
+[marketplaces.tjentic]
 source_type = "git"
-source = "https://github.com/tj-agents/marketplace.git"
-sparse_paths = [".agents/plugins", ".claude-plugin", "plugins"]
+source = "https://github.com/tjentic/marketplace.git"
 
-[plugins."agent-store@tj-agents"]
+[plugins."agent@tjentic"]
 enabled = true
 
-[plugins."agent@tj-agents"]
+[plugins."design@tjentic"]
 enabled = true
 
-[plugins."base@tj-agents"]
+[plugins."dev@tjentic"]
 enabled = true
 
-[plugins."cli@tj-agents"]
+[plugins."dotnet@tjentic"]
 enabled = true
 
-[plugins."dotnet@tj-agents"]
+[plugins."github-actions@tjentic"]
 enabled = true
 
-[plugins."engineering@tj-agents"]
+[plugins."personal@tjentic"]
 enabled = true
-
-[plugins."github-actions@tj-agents"]
-enabled = true
-
-[plugins."personal@tj-agents"]
-enabled = true
-
-[plugins."workflow@tj-agents"]
-enabled = true
-
-# END repo-declared agent capabilities
